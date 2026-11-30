@@ -26,12 +26,12 @@
 
 ## 主要特点
 
-- **零依赖零请求**: 图标是内联 SVG，字体用系统字体栈，图片全部本地存放，没有任何外部资源请求，首屏无需等待网络。
+- **零依赖零请求**: 界面图标是内联 SVG，工具链用本地品牌图标（`img/tool-icons/`），字体用系统字体栈，图片全部本地存放，没有任何外部资源请求，首屏无需等待网络。
 - **明暗双主题**: 浅色与暗色各一套设计令牌，默认跟随操作系统设置，导航栏右侧的按钮可手动切换并写入 `localStorage`；`<head>` 里的内联脚本在首屏渲染前就确定主题，暗色用户不会看到白闪。
 - **项目叙事**: 阿尔特经历拆为 `Part 01` 山子高科 V17 整车开发、`Part 02` 灵探多智能体系统与 `Part 03` 多车型性能开发与仿真平台（北汽影智 A1 四驱增程、P1+P3 仿真平台、奇瑞 VAN），并用纯 CSS 架构图串联「AI 专家系统 → 多智能体平台」的演进；2026 X光计划 AI 大赛二等奖（洞察奖）在首屏、项目段与荣誉区三处呈现。
 - **侧栏名片**: 城市、从业年限与当前任职一眼可见；联系方式包含下载 CV、微信、抖音、邮箱与 GitHub，微信和抖音点击后弹出二维码名片。
 - **工作经历选项卡**: 阿尔特 / 福田康明斯 / 奇瑞汽车按任职时间倒序排列，桌面吸顶、≤640px 横向滚动，支持方向键切换；关闭 JS 时三家公司内容按顺序全部展开。
-- **技术能力选项卡**: AI / LLM · 传统工程 · 工具链三组，与工作经历共用同一套交互逻辑但桌面不吸顶，≤640px 三列等宽排布；关闭 JS 时三组内容全部展开。
+- **技术能力选项卡**: 传统工程 · AI 工程 · 工具链三组，与工作经历共用同一套交互逻辑但桌面不吸顶，≤640px 三列等宽排布；关闭 JS 时三组内容全部展开。工具链按 6 个语义分组展示，标签带品牌图标，均有官网、点击直达（新窗口打开）。
 - **深空极简**: 浅色白底、暗色近黑底，indigo 单一强调色，四档文字层级、分区编号、卡片化经历，长页面也有清晰的视觉落点。
 - **滚动交互**: 顶部阅读进度条、导航自动高亮当前区块、内容滚动淡入，并遵循 `prefers-reduced-motion` 自动降级。
 - **响应式**: 针对 375 / 768 / 1024 / 1440 四档调校；窄屏侧栏回落为顶部区块，表格自动堆叠成卡片；矮屏会自动压缩侧栏间距，避免出现滚动条。
@@ -48,7 +48,7 @@
 
 1. 打开 `index.html`，按「[内容维护](#内容维护)」一节的对照表替换文字内容。
 1. 用你自己的 PDF 覆盖 `Resume.pdf`，**文件名保持 `Resume.pdf`**（大小写敏感），导航栏的 `CV`、首屏的「下载 CV」与侧栏的「下载 CV」都会指向它。
-1. 换成真实头像，参考「[换成真实头像](#换成真实头像)」。
+1. 换掉头像，参考「[更换头像](#更换头像)」。
 1. `commit` 并 `push` 到 `main`，GitHub Pages 约 1 分钟后自动重新构建。
 
 ## 页面结构
@@ -67,7 +67,7 @@
 | 1 | 概览 Overview | `#about` | Hero 封面 `.hero`（姓名/职位/关键数字/CTA）+ 自我评价引文 `.quote` + 核心优势勾选列表 `.checks` |
 | 2 | 教育背景 Education | `#education` | 时间 + 学校 + 专业 + 学位，配校徽 `img/HIT-dark.png` |
 | 3 | 工作经历 Experience | `#experience` | 公司选项卡 `.exp-tabs`（阿尔特 / 福田康明斯 / 奇瑞汽车，按任职时间倒序）+ `.exp` 卡片（公司/职位/时间地点）+ 职责表 `.table` + 架构图 `.flow` + 关键成果表；阿尔特段落内用 `Part 01`（山子高科 V17 整车开发）、`Part 02`（灵探多智能体系统）与 `Part 03`（多车型性能开发与仿真平台：北汽影智 A1、P1+P3 平台、奇瑞 VAN）分段，含项目导览 `.anchor-chips`、获奖提示 `.award-callout` |
-| 4 | 技术能力 Skills | `#skills` | 分组选项卡 `.skill-tabs`（AI / LLM · 传统工程 · 工具链，不吸顶）+ 分段进度条 `.meter`（`data-v` 控制亮几格）+ 工具链标签 `.tags` |
+| 4 | 技术能力 Skills | `#skills` | 分组选项卡 `.skill-tabs`（传统工程 · AI 工程 · 工具链，不吸顶）+ 分段进度条 `.meter`（`data-v` 控制亮几格）+ 工具链标签 `.tags` |
 | 5 | 专利与论文 Publications | `#publications` | 专利表（名称/类型状态/时间/署名）+ 论文 `.pub-list` + 经验报告 `.report-grid` |
 | 6 | 获奖与荣誉 Honors | `#honors` | `[A1]` 编号 + 奖项 + 日期 + 角色/颁奖方；2026 X光计划 AI 大赛二等奖（洞察奖）置顶并高亮 |
 
@@ -81,11 +81,14 @@
 ├── index.html     页面结构 + 全部文字内容 + 内联脚本（主题 / 选项卡 / 弹层 / 滚动交互）
 ├── style.css      设计令牌 + 明暗双主题 + 组件样式 + 响应式 + 打印样式
 ├── img/           本地图片：校徽、微信与抖音二维码等
+│   └── tool-icons/ 工具链品牌图标（30 个，SVG / PNG，见下方来源说明）
 ├── screenshot.png README 配图
 ├── Resume.pdf     简历占位文件，请替换成你自己的（文件名保持不变）
 ├── .nojekyll      告诉 GitHub Pages 不要用 Jekyll 处理
 └── README.md      本文件
 ```
+
+**工具链图标来源**：彩色 Logo 取自 [devicon](https://devicon.dev/)（MIT）与 [simple-icons](https://simpleicons.org/)（CC0），其中 Claude Code 使用 Claude 星芒标识，MinerU 用官方仓库 SVG，ModelScope、GGUF、FAISS 用本地 PNG，llama.cpp 取自 [ggml-org/llama.brand](https://github.com/ggml-org/llama.brand)（CC BY-NC 4.0，用于标识项目），AVL Cruise 取自本机安装目录 `resource\svgicons\ProductIcons\cruise.svg`，AMESim 取自 `Amesim\AMESim.ico` 的 256px 帧；均为各品牌商标，仅用于标识对应工具。新增图标时放进 `img/tool-icons/`，在 `.tag`（`a` 或 `span`）里加一个 16×16 的 `<img class="tool-ico">` 即可；横向长条 Logo 追加 `tool-ico--wide`，深色剪影追加 `tool-ico--dark`，深底亮字的双色图标追加 `tool-ico--swap`。
 
 ## 视觉规范
 
@@ -117,7 +120,7 @@
 | 核心职责 / 关键成果 / 代表项目 / 专利 | `<table class="table table-stack">`，新增行照抄 `<tr>`，首列用 `<th scope="row" class="t-key">` |
 | 架构图节点 | `.flow` 内的 `.flow-node`、`.flow-bar` |
 | 技能熟练度 | `.meter` 的 `data-v="1~5"`，同时改 `aria-label` |
-| 工具链标签 | `.tags` 下的 `<li>` |
+| 工具链标签 | `.tags` 下的 `<li><a class="tag" href="…">`；外链统一 `target="_blank" rel="noopener noreferrer"`。如需保留不可点的内部标签，用 `<li><span class="tag">` |
 | 获奖 / 学历 | `.awards li` / `.edu li` |
 | 主题颜色 | `style.css` 顶部的 `:root` 与 `:root[data-theme="dark"]` |
 | 更新时间 | 页脚 `.footer` |
@@ -135,24 +138,22 @@
 </li>
 ```
 
-## 换成真实头像
+## 更换头像
 
-现在的头像是一个带渐变环和虚线圆的装饰性占位（`.avatar` 完全由 CSS 绘制）。换成真实照片：
+头像位于侧栏顶部，文件是 `img/avatar.webp`（444×444，WebP，约 12 KB），由 `.avatar` 容器内的 `<img>` 引用，CSS 负责圆形裁剪：
 
-1. 把照片放到 `img/avatar.jpg`。
-1. 把侧栏里的 `<div class="avatar" aria-hidden="true"></div>` 替换为：
+```css
+.avatar { border-radius: 50%; overflow: hidden; }
+.avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
+```
 
-    ```html
-    <img src="img/avatar.jpg" alt="头像" class="avatar" />
-    ```
+`.avatar` 的径向渐变作为图片加载前的占位，加载完成后被图片覆盖。
 
-1. 在 `style.css` 中补一句，让图片裁切填满圆形：
+更换时：
 
-    ```css
-    img.avatar { object-fit: cover; object-position: top; }
-    ```
-
-`<img>` 是替换元素，原来 `.avatar::before` / `.avatar::after` 画的虚线圆与光晕不会再渲染，不需要额外处理。
+1. 准备一张正方形头像图（建议 444×444 或更大），转成 WebP 覆盖 `img/avatar.webp`。
+2. 若主体不在正中，调整 `object-position`（例如 `object-position: 50% 40%`）微调裁剪重心。
+3. `<img>` 上的 `width="148" height="148"` 用于占位防抖动，与 CSS 默认显示尺寸一致，改尺寸时两边同步即可。
 
 ## 替换简历
 
@@ -192,4 +193,3 @@ git push
 
 - 侧栏姓名与 Hero 标题当前显示为 `hhh`（匿名版），替换成真实姓名后记得同步 `<title>` 与 `<meta name="description">`
 - `Resume.pdf` 仍是占位文件
-- 头像是 CSS 绘制的装饰圆，等真实照片就位后按「[换成真实头像](#换成真实头像)」替换
