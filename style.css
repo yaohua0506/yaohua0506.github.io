@@ -360,11 +360,10 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   color: var(--text-4);
 }
 
-/* 侧栏技能列表 */
+/* 侧栏技能列表：细描边图标 + 名称 */
 .side-bio.side-skill li {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 8px;
   padding: 5px 0;
   text-align: left;
@@ -372,7 +371,18 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
 }
 .side-bio.side-skill li:last-child { border-bottom: 0; }
 .side-bio.side-skill li::before { display: none; }
-.side-skill-name { font-size: 12px; color: var(--text-2); }
+.side-skill-ico {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  color: var(--text-3);
+}
+.side-skill-name { flex: 1; min-width: 0; font-size: 12px; color: var(--text-2); }
 
 /* 侧栏分区块与小标题 */
 .side-block { margin: 0 0 16px; text-align: left; }
