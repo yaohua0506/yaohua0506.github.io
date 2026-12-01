@@ -61,7 +61,7 @@
 | — | 概览 Overview（首屏封面，无分区编号） | `#about` | Hero 封面 `.hero`（姓名 / 职位 / 文案 / 关键数字） |
 | 1 | 教育背景 Education | `#education` | 时间 + 学校 + 专业 + 学位，配校徽 `img/HIT-dark.png` |
 | 2 | 工作经历 Experience | `#experience` | 公司选项卡 `.exp-tabs`（阿尔特 2025.07 — 至今 / 福田康明斯 2013.04 — 2025.04 / 奇瑞汽车 2006.07 — 2013.04，按任职时间倒序）+ `.exp` 卡片（公司/职位/时间地点）+ `.bullets` 职责列表（整车动力经济性开发 / AI 多智能体与仿真平台）+ 获奖提示 `.award-callout` + 代表性项目表 `.table`；阿尔特段落含山子高科 A0 级增程 SUV、奇瑞中 VAN3.0 混动、灵探多智能体系统与插电式混合动力汽车动力经济性仿真能力建设项目四个平级项目 |
-| 3 | 技术能力 Skills | `#skills` | 分组选项卡 `.skill-tabs`（整车工程 6 项 / AI 工程 8 项 / 工具链 7 组，不吸顶）+ 分段进度条 `.meter`（`data-v` 控制亮几格）+ 工具链标签 `.tags`（7 个语义分组，图标文件 34 个） |
+| 3 | 技术能力 Skills | `#skills` | 分组选项卡 `.skill-tabs`（整车工程 6 项 / AI 工程 8 项 / 工具链 7 组，不吸顶）+ 技能名 / 描述两列 `.skill-list` + 工具链标签 `.tags`（7 个语义分组，图标文件 34 个） |
 | 4 | 专利 · 论文 · 经验报告 Publications | `#publications` | 成果选项卡 `.pub-tabs`（专利 13 项 / 论文 3 篇 / 经验报告 12 篇）+ `.pub-cards` 卡片（标题 / 类型状态 / 时间 / 署名，专利标题可点击查看原文） |
 | 5 | 获奖与荣誉 Honors | `#honors` | `[A1]` 编号 + 奖项 + 日期 + 角色/项目 + 奖杯 / 证书缩略图（点击看大图）；2026 阿尔特X光计划 AI 大赛二等奖（洞察奖）置顶展示并配奖杯缩略图 |
 
@@ -119,13 +119,13 @@
 | 核心职责 | `.bullets` 下的 `<li>`，新增条目照抄一行 |
 | 代表性项目 | `<table class="table table-stack">`，新增行照抄 `<tr>`，首列用 `<th scope="row" class="t-key">` |
 | 专利 / 论文 / 经验报告 | `.pub-panel` 下的 `<ul class="pub-cards">`，新增卡片照抄 `<li>`，并按顺序改 `.pub-num`；面板 `id`（`#patents` / `#papers` / `#reports`）是可分享锚点 |
-| 技能熟练度 | `.meter` 的 `data-v="1~5"`，同时改 `aria-label` |
+| 侧栏技能熟练度 | `.side-skill` 的 `.meter-sm`，改 `data-v="1~5"` 时同步 `aria-label` |
 | 工具链标签 | `.tags` 下的 `<li><a class="tag" href="…">`；外链统一 `target="_blank" rel="noopener noreferrer"`。如需保留不可点的内部标签，用 `<li><span class="tag">` |
 | 获奖 / 学历 | `.awards li` / `.edu li`；获奖缩略图用 `data-photo` 指向大图 |
 | 主题颜色 | `style.css` 顶部的 `:root` 与 `:root[data-theme="dark"]` |
 | 更新时间 | 页脚 `.footer` |
 
-**改进度条时**记得同步 `aria-label="熟练度 N 分，满分 5 分"`，否则读屏与打印会不一致。
+**改侧栏技能进度条时**记得同步 `aria-label="熟练度 N 分，满分 5 分"`，否则读屏与打印会不一致。
 
 **改专利 / 论文 / 报告数量时**，同步成果选项卡上的 `13 项 / 3 篇 / 12 篇` 与对应 `.pub-note`；专利数还出现在首屏 `hero-stats`，共三处要一起改，论文与报告数各两处。
 

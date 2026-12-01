@@ -1526,7 +1526,7 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
 }
 .skill-list li {
   display: grid;
-  grid-template-columns: 172px 88px minmax(0, 1fr);
+  grid-template-columns: 190px minmax(0, 1fr);
   gap: 14px;
   align-items: center;
   padding: 11px 0;
@@ -2178,11 +2178,10 @@ a.pub-title:focus-visible .pub-link-icon { opacity: 1; }
   .hero-stats strong { font-size: 19px; }
 
   .skill-list li {
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr);
     row-gap: 6px;
     align-items: center;
   }
-  .skill-desc { grid-column: 1 / -1; }
 
   .flow-row { flex-direction: column; }
   .flow-node { width: 100%; max-width: none; }
