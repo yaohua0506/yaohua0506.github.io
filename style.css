@@ -1130,12 +1130,6 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   color: var(--text-2);
 }
 
-.section > p.exp-span {
-  margin: 14px 0 0;
-  font-size: 13px;
-  color: var(--text-3);
-}
-
 /* 工作经历 / 技术能力：选项卡 */
 .exp-tabs-wrap,
 .skill-tabs-wrap,
