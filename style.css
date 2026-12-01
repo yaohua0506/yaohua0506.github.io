@@ -416,7 +416,7 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   color: var(--text-4);
 }
 
-/* 联系方式：两列排布（CV + GitHub 一行、微信 + 抖音 一行、邮箱整行） */
+/* 联系方式：两列排布（邮箱整行、微信 + GitHub 一行、下载 CV 整行） */
 .side-contact .social-icons {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px 10px;
@@ -425,6 +425,8 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
 }
 .side-contact .social-icons li { align-items: center; gap: 8px; }
 .side-contact .social-icons .ico { width: 26px; height: 26px; padding: 6px; }
+/* 邮箱地址较长、首尾两项各占整行，中间微信与 GitHub 并排 */
+.side-contact .social-icons li:first-child,
 .side-contact .social-icons li:last-child { grid-column: 1 / -1; }
 .side-contact .social-icons a { white-space: nowrap; }
 .side-block .side-bio { margin: 0; }
@@ -511,7 +513,7 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
 }
 .side-meta li { text-wrap: balance; }
 
-/* 二维码弹层（微信 / 抖音共用） */
+/* 二维码弹层（微信 + 获奖大图共用） */
 .qr-modal {
   width: min(92vw, 360px);
   max-height: 90vh;
@@ -667,7 +669,7 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
 }
 
 .hero-stats {
-  margin: 22px 0;
+  margin: 22px 0 0;
   padding: 0;
   list-style: none;
   display: grid;
@@ -695,12 +697,6 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   display: block;
   margin-top: 2px;
   font-size: 12px;
-  color: var(--text-3);
-}
-
-.hero-note {
-  margin: 14px 0 0;
-  font-size: 12.5px;
   color: var(--text-3);
 }
 
@@ -1133,22 +1129,6 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   font-size: 13px;
   color: var(--text-2);
 }
-
-.hero-award {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  margin: 0 0 18px;
-  padding: 7px 13px;
-  border: 1px solid var(--accent-line);
-  border-radius: 999px;
-  background: var(--accent-soft);
-  font-size: 12.5px;
-  line-height: 1.6;
-  color: var(--accent-strong);
-}
-.hero-award svg { width: 17px; height: 17px; flex: none; fill: currentColor; }
-.hero-award strong { font-weight: 700; }
 
 .section > p.exp-span {
   margin: 14px 0 0;
@@ -2347,7 +2327,6 @@ a.pub-title:focus-visible .pub-link-icon { opacity: 1; }
   .hero-stats { margin: 10px 0 0; gap: 14px; }
   .hero-stats li { padding: 0; border: 0; background: none; }
   .hero-stats strong { font-size: 13pt; }
-  .hero-note { margin-top: 6px; }
 
   .section { padding-top: 14px; page-break-inside: auto; }
   .section h2 {
@@ -2404,7 +2383,6 @@ a.pub-title:focus-visible .pub-link-icon { opacity: 1; }
   .exp-stack { border-top: 0; padding-top: 4px; }
 
   .anchor-chips { display: none; }
-  .hero-award { border-color: #999; background: none; }
   .part-head {
     margin: 14px 0 6px;
     padding-top: 10px;
