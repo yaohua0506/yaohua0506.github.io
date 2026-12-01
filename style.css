@@ -949,13 +949,6 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
 }
 .exp-project .en { font-size: 12px; }
 
-.exp-desc {
-  margin: 0 0 14px;
-  font-size: 14.5px;
-  color: var(--text-2);
-  text-align: justify;
-}
-
 .exp-label {
   display: flex;
   align-items: center;
@@ -1097,7 +1090,6 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   background: var(--bg-soft);
 }
 .bridge .exp-label { margin-top: 0; }
-.bridge .exp-desc { margin-bottom: 12px; }
 .bridge .flow { margin-bottom: 0; background: var(--surface); }
 
 .award-callout {
