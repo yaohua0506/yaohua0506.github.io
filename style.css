@@ -457,7 +457,7 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
 }
 .side-awards li:last-child { border-bottom: 0; }
 .sa-year { font-family: var(--mono); font-size: 10px; color: var(--text-4); }
-.sa-award { font-size: 11.5px; font-weight: 700; line-height: 1.45; color: var(--text); }
+.sa-award { font-size: 11.5px; font-weight: 400; line-height: 1.45; color: var(--text-2); }
 
 /* 图标链接：方形浅底按钮 */
 .social-icons {
