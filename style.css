@@ -435,9 +435,8 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
 }
 .side-contact .social-icons li { align-items: center; gap: 8px; }
 .side-contact .social-icons .ico { width: 26px; height: 26px; padding: 6px; }
-/* 邮箱地址较长、首尾两项各占整行，中间微信与 GitHub 并排 */
-.side-contact .social-icons li:first-child,
-.side-contact .social-icons li:last-child { grid-column: 1 / -1; }
+/* 邮箱地址较长占整行，微信与 GitHub 并排（下载 CV 入口已注释） */
+.side-contact .social-icons li:first-child { grid-column: 1 / -1; }
 .side-contact .social-icons a { white-space: nowrap; }
 .side-block .side-bio { margin: 0; }
 
