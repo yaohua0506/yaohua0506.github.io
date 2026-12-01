@@ -360,7 +360,7 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   color: var(--text-4);
 }
 
-/* 侧栏技能熟练度：复用 .meter 五段进度条 */
+/* 侧栏技能列表 */
 .side-bio.side-skill li {
   display: flex;
   align-items: center;
@@ -1541,30 +1541,6 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   color: var(--text);
 }
 
-/* 分段进度条 */
-.meter {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  width: 88px;
-  height: 6px;
-}
-.meter i {
-  flex: 1;
-  height: 6px;
-  border-radius: 99px;
-  background: var(--border);
-  transition: background-color .3s var(--ease);
-}
-.meter[data-v="1"] i:nth-child(1),
-.meter[data-v="2"] i:nth-child(-n + 2),
-.meter[data-v="3"] i:nth-child(-n + 3),
-.meter[data-v="4"] i:nth-child(-n + 4),
-.meter[data-v="5"] i:nth-child(-n + 5) { background: var(--accent-strong); }
-
-.meter-sm { width: 62px; height: 5px; vertical-align: middle; }
-.meter-sm i { height: 5px; }
-
 .skill-desc {
   font-size: 13.5px;
   color: var(--text-2);
@@ -2406,10 +2382,6 @@ a.pub-title:focus-visible .pub-link-icon { opacity: 1; }
   .flow { padding: 10px; border: 1px solid #999; background: none; }
   .flow-node, .flow-bar { background: none; }
   .flow-items li { background: none; padding: 0 8px 0 0; }
-
-  .meter { width: auto; }
-  .meter i { display: none; }
-  .meter::after { content: attr(data-v) "/5"; font-size: 9pt; color: #333; }
 
   .tag { border-color: #999; background: none; }
   .tool-ico { -webkit-print-color-adjust: exact; print-color-adjust: exact; }

@@ -26,7 +26,7 @@
 - **选项卡降级**：无 JS 时三组面板应全部展开，`.js` 类由底部脚本加到 `<html>` 后才显示选项卡。不要在 HTML 里预置 `hidden`；新增/删除面板要同步 `id` / `aria-controls` / `aria-labelledby` / `aria-selected` / `tabindex`，否则 ARIA 与方向键切换会错。
 - **hash 同步**：工作经历与成果选项卡启用 `hashSync`，面板 `id` 就是可分享锚点，改 id 会破坏旧链接；技能选项卡不启用。
 - **共用弹层**：唯一的 `<dialog id="qrModal">` 同时处理 `data-qr`（二维码）和 `data-photo`（获奖大图），后者切 `is-photo` 类。新增入口只需加带 `data-*` 的 `<a>`，不要再建第二个 dialog。
-- **数字多处重复**：专利数（13）同时出现在成果选项卡、`.pub-note` 与 Hero `hero-stats`；论文/报告数在选项卡与 `.pub-note` 各一份；侧栏技能 `data-v` 必须与 `aria-label="熟练度 N 分…"` 一致；姓名出现在 Hero、侧栏、`<title>`、`og:title`（`og:title` 目前仍是旧的 `hhh`，改身份信息时别漏）。
+- **数字多处重复**：专利数（13）同时出现在成果选项卡、`.pub-note` 与 Hero `hero-stats`；论文/报告数在选项卡与 `.pub-note` 各一份；姓名出现在 Hero、侧栏、`<title>`、`og:title`（`og:title` 目前仍是旧的 `hhh`，改身份信息时别漏）。
 - **分区编号**：`01–05` 由 CSS 计数器（`.section h2::before`）按 DOM 顺序生成（概览首屏无标题、不计入编号），增删分区不用手改数字，但要同步顶部导航与 `README` 分区表。
 - **打印**：`@media print` 负责展开所有被 JS 隐藏的面板、隐藏选项卡/导航/主题按钮、把暗色令牌压成浅色。动了选项卡或布局必须回归打印。
 - **响应式断点**：1140 / 900 / 760 / 640 / 520px，另有 `min-width: 901px and max-height: 950px` 的矮屏压缩；≤900px 侧栏变顶部并隐藏侧栏技能与荣誉。新增区块时检查这几档。
