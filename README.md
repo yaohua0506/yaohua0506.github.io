@@ -14,12 +14,6 @@
 
 <p align="center">整车动力经济性专家 × AI 驱动整车性能开发 · 纯静态零依赖 · 深空极简 + 明暗双主题</p>
 
-<p align="center">
-    <br>
-    <img src="./screenshot.png" width="100%" alt="页面截图" />
-    <br>
-</p>
-
 在线预览：<https://yaohua0506.github.io/>
 
 站点本体只有 `index.html` + `style.css` 两个代码文件，加上 `img/` 下的本地图片，不加载任何 CDN、字体或前端框架，断网双击也能正常打开。
@@ -30,7 +24,7 @@
 - **明暗双主题**: 浅色与暗色各一套设计令牌，默认跟随操作系统设置，导航栏右侧的按钮可手动切换并写入 `localStorage`；`<head>` 里的内联脚本在首屏渲染前就确定主题，暗色用户不会看到白闪。
 - **项目叙事**: 阿尔特经历按「整车动力经济性开发」与「AI 多智能体与仿真平台」两段职责展开，覆盖山子高科 A0 级增程 SUV、北汽影智 A1 四驱增程 SUV、奇瑞中 VAN3.0 混动、灵探多智能体系统与自研 P1+P3 仿真平台五个平级项目，并附获奖提示与代表性项目表；2026 阿尔特X光计划 AI 大赛二等奖（洞察奖）在首屏、项目段与荣誉区三处呈现。
 - **侧栏名片**: 头像、姓名、职位与「北京 · 20 年汽车工程」一眼可见；下方是 6 条专业技能进度条与 4 条获奖荣誉摘要，联系方式包含下载 CV、微信、抖音、邮箱与 GitHub，微信和抖音点击后弹出二维码名片。
-- **工作经历选项卡**: 阿尔特 / 福田康明斯 / 奇瑞汽车按任职时间倒序排列，桌面吸顶、≤640px 横向滚动，支持方向键切换；面板 `id`（如 `#exp-panel-iat`）可直接作为 hash 链接分享，打开后自动切到对应公司；关闭 JS 时三家公司内容按顺序全部展开。
+- **工作经历选项卡**: 阿尔特（2025.07 — 至今）/ 福田康明斯（2013.04 — 2025.04）/ 奇瑞汽车（2006.07 — 2013.04）按任职时间倒序排列，桌面吸顶、≤640px 横向滚动，支持方向键切换；面板 `id`（如 `#exp-panel-iat`）可直接作为 hash 链接分享，打开后自动切到对应公司；关闭 JS 时三家公司内容按顺序全部展开。
 - **技术能力选项卡**: 传统工程（7 项）/ AI 工程（8 项）/ 工具链（7 组）三个选项卡，与工作经历共用同一套交互逻辑但桌面不吸顶，≤640px 三列等宽排布；关闭 JS 时三组内容全部展开。工具链按 7 个语义分组展示（整车仿真 / AI 与编排 / 模型与推理 / 深度学习 / 开发环境与工具 / 语言与框架 / 数据与检索），标签配本地品牌图标（`img/tool-icons/` 共 34 个文件），均有官网、点击直达（新窗口打开）。成果区沿用同一套选项卡逻辑，分为专利 / 论文 / 经验报告三组，面板 `id` 同样支持 hash 直链。
 - **深空极简**: 浅色白底、暗色近黑底，indigo 单一强调色，四档文字层级、分区编号、卡片化经历，长页面也有清晰的视觉落点。
 - **滚动交互**: 顶部阅读进度条、导航自动高亮当前区块、内容滚动淡入，并遵循 `prefers-reduced-motion` 自动降级。
@@ -66,7 +60,7 @@
 |---|---|---|---|
 | 1 | 概览 Overview | `#about` | Hero 封面 `.hero`（姓名/职位/关键数字/CTA）+ 自我评价引文 `.quote` + 核心优势勾选列表 `.checks` |
 | 2 | 教育背景 Education | `#education` | 时间 + 学校 + 专业 + 学位，配校徽 `img/HIT-dark.png` |
-| 3 | 工作经历 Experience | `#experience` | 公司选项卡 `.exp-tabs`（阿尔特 / 福田康明斯 / 奇瑞汽车，按任职时间倒序）+ `.exp` 卡片（公司/职位/时间地点）+ 概述 `.exp-desc` + `.bullets` 职责列表（整车动力经济性开发 / AI 多智能体与仿真平台）+ 获奖提示 `.award-callout` + 代表性项目表 `.table`；阿尔特段落含山子高科 A0 级增程 SUV、北汽影智 A1 四驱增程 SUV、奇瑞中 VAN3.0 混动、灵探多智能体系统与自研 P1+P3 仿真平台五个平级项目 |
+| 3 | 工作经历 Experience | `#experience` | 公司选项卡 `.exp-tabs`（阿尔特 2025.07 — 至今 / 福田康明斯 2013.04 — 2025.04 / 奇瑞汽车 2006.07 — 2013.04，按任职时间倒序）+ `.exp` 卡片（公司/职位/时间地点）+ 概述 `.exp-desc` + `.bullets` 职责列表（整车动力经济性开发 / AI 多智能体与仿真平台）+ 获奖提示 `.award-callout` + 代表性项目表 `.table`；阿尔特段落含山子高科 A0 级增程 SUV、北汽影智 A1 四驱增程 SUV、奇瑞中 VAN3.0 混动、灵探多智能体系统与自研 P1+P3 仿真平台五个平级项目 |
 | 4 | 技术能力 Skills | `#skills` | 分组选项卡 `.skill-tabs`（传统工程 7 项 / AI 工程 8 项 / 工具链 7 组，不吸顶）+ 分段进度条 `.meter`（`data-v` 控制亮几格）+ 工具链标签 `.tags`（7 个语义分组，图标文件 34 个） |
 | 5 | 专利 · 论文 · 经验报告 Publications | `#publications` | 成果选项卡 `.pub-tabs`（专利 13 项 / 论文 3 篇 / 经验报告 12 篇）+ `.pub-cards` 卡片（标题 / 类型状态 / 时间 / 署名，专利标题可点击查看原文） |
 | 6 | 获奖与荣誉 Honors | `#honors` | `[A1]` 编号 + 奖项 + 日期 + 角色/项目 + 奖杯 / 证书缩略图（点击看大图）；2026 阿尔特X光计划 AI 大赛二等奖（洞察奖）置顶展示并配奖杯缩略图 |
@@ -82,7 +76,6 @@
 ├── style.css      设计令牌 + 明暗双主题 + 组件样式 + 响应式 + 打印样式
 ├── img/           本地图片：头像、校徽、公司 logo、微信 / 抖音二维码、奖杯与证书图（`*-thumb.webp` 为缩略图）等
 │   └── tool-icons/ 工具链品牌图标（34 个，SVG / PNG，见下方来源说明）
-├── screenshot.png README 配图
 ├── Resume.pdf     简历占位文件，请替换成你自己的（文件名保持不变）
 ├── .nojekyll      告诉 GitHub Pages 不要用 Jekyll 处理
 ├── .gitignore     忽略私人资料、临时截图与系统文件
@@ -111,7 +104,7 @@
 
 | 要改的内容 | 在 index.html 里找 |
 |---|---|
-| 姓名 | Hero 的 `<h1 class="hero-name">` 与侧栏 `<p class="side-name">`（两处保持一致） |
+| 姓名 | Hero 的 `<h1 class="hero-name">`、侧栏 `<p class="side-name">` 与页脚 `.footer`（三处保持一致） |
 | 页面标题 / 分享信息 | `<head>` 里的 `<title>`、`<meta name="description">`、`og:title`、`og:description`；`og:title` 目前仍是旧值 `hhh` |
 | 侧栏元信息（城市 / 年限） | `<ul class="side-meta">` |
 | 侧栏专业技能 / 获奖荣誉 | `.side-skills` 下的 `.side-bio.side-skill`（`data-v` 控制进度条）与 `.side-honors` 下的 `.side-awards` |
@@ -120,6 +113,7 @@
 | 关键数字 | Hero 内的 `<ul class="hero-stats">` |
 | 个人简介 / 自我评价 | `#about` 下的 `.hero-sub` 与 `.quote` |
 | 一段工作经历 | `<article class="exp exp-panel">`，整块复制/删除，并同步选项卡按钮与 `aria-controls`；面板 `id` 同时是可分享锚点，改名会破坏旧链接 |
+| 任职时间 | 选项卡 `.exp-tab-meta`、卡片 `.exp-when`（中文）与 `.exp-when .en`（英文），一家公司共 3 处，需一起改 |
 | 核心职责 | `.bullets` 下的 `<li>`，新增条目照抄一行 |
 | 代表性项目 | `<table class="table table-stack">`，新增行照抄 `<tr>`，首列用 `<th scope="row" class="t-key">` |
 | 专利 / 论文 / 经验报告 | `.pub-panel` 下的 `<ul class="pub-cards">`，新增卡片照抄 `<li>`，并按顺序改 `.pub-num`；面板 `id`（`#patents` / `#papers` / `#reports`）是可分享锚点 |
@@ -197,6 +191,5 @@ git push
 
 ## 已知占位
 
-- `og:title` 仍是旧值 `hhh | Vehicle Power Performance …`，与 Hero / 侧栏的「胡耀华」不一致；改身份信息时同步 `<title>`、`<meta name="description">` 与 `og:title` / `og:description`。
-- `screenshot.png` 仍是旧版截图，Hero 与侧栏显示 `hhh`，建议用当前页面重新截图后替换。
-- `Resume.pdf` 仍是占位文件。
+- `og:title` 仍是旧值 `hhh | Vehicle Power Performance …`；`<title>` 与 `<meta name="description">` 已改为 `Yaohua Hu` / 胡耀华，改身份信息时四处一起同步。
+- `Resume.pdf` 仍是 858 字节的占位文件。
