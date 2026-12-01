@@ -844,50 +844,6 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   color: var(--accent-strong);
 }
 
-.quote {
-  margin: 0;
-  padding: 16px 18px;
-  border-left: 3px solid var(--accent-line);
-  border-radius: 0 12px 12px 0;
-  background: var(--bg-soft);
-  font-size: 14.5px;
-  line-height: 1.8;
-  color: var(--text-2);
-  text-align: justify;
-}
-.quote .en { margin-top: 10px; }
-
-.checks {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: grid;
-  gap: 8px;
-  font-size: 14.5px;
-}
-.checks li {
-  position: relative;
-  padding-left: 26px;
-  color: var(--text-2);
-}
-.checks li::before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  top: 5px;
-  width: 16px;
-  height: 16px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  border: 1px solid var(--accent-line);
-  background: var(--accent-soft);
-  font-size: 10px;
-  font-weight: 700;
-  line-height: 1;
-  color: var(--accent-strong);
-}
-
 /* ============================================================
    08 工作经历
    ============================================================ */
@@ -1365,6 +1321,14 @@ em { font-style: normal; font-weight: 600; color: var(--text-2); }
   color: var(--text-2);
 }
 .bullets li::marker { color: var(--accent-strong); }
+.bullets ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  list-style: disc;
+}
 
 /* ============================================================
    09 表格
@@ -2404,8 +2368,6 @@ a.pub-title:focus-visible .pub-link-icon { opacity: 1; }
 
   .lead { padding: 0 0 0 10px; background: none; border-left: 2px solid #999; }
   .lead-meta li { border-color: #999; background: none; }
-  .quote { padding: 0 0 0 10px; border-left: 2px solid #999; background: none; }
-  .checks li::before { border: 0; background: none; color: #000; }
 
   .exp {
     margin: 0 0 12px;
