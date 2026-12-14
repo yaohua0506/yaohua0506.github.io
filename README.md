@@ -25,7 +25,7 @@
 - **项目叙事**: 阿尔特经历按「整车动力经济性开发」与「AI 多智能体与仿真平台」两段职责展开，覆盖山子高科 A0 级增程 SUV、奇瑞中 VAN3.0 混动、动力经济性多智能体系统与插电式混合动力汽车动力经济性仿真能力建设项目四个平级项目，并附获奖提示与代表性项目表；2026 阿尔特X光计划 AI 大赛二等奖（洞察奖）在项目段的获奖提示与荣誉区两处呈现。
 - **侧栏名片**: 头像、姓名、职位与「北京 · 20 年汽车工程」一眼可见；下方是 7 条带细描边图标的专业技能与 4 条获奖荣誉摘要，联系方式为两列网格（邮箱整行，微信与 GitHub 并排），微信点击后弹出二维码名片。
 - **工作经历选项卡**: 阿尔特（2025.07 — 至今）/ 福田康明斯（2013.04 — 2025.04）/ 奇瑞汽车（2006.07 — 2013.04）按任职时间倒序排列，桌面吸顶、≤640px 横向滚动，支持方向键切换；面板 `id`（如 `#exp-panel-iat`）可直接作为 hash 链接分享，打开后自动切到对应公司；关闭 JS 时三家公司内容按顺序全部展开。
-- **技术能力选项卡**: 整车工程（6 项）/ AI 工程（8 项）/ 工具链（7 组）三个选项卡，与工作经历共用同一套交互逻辑但桌面不吸顶，≤640px 三列等宽排布；关闭 JS 时三组内容全部展开；整车工程与 AI 工程只展示技能名 + 描述两列，不带熟练度评分（≤640px 单列堆叠）。工具链按 7 个语义分组展示（整车仿真 / AI 与编排 / 模型与推理 / 深度学习 / 开发环境与工具 / 语言与框架 / 数据与检索），标签配本地品牌图标（`img/tool-icons/` 共 34 个文件），均有官网、点击直达（新窗口打开）。成果区沿用同一套选项卡逻辑，分为专利 / 论文 / 经验报告三组，面板 `id` 同样支持 hash 直链。
+- **技术能力选项卡**: 整车工程（6 项）/ AI 工程（8 项）/ 工具链（7 组）三个选项卡，与工作经历共用同一套交互逻辑但桌面不吸顶，≤640px 三列等宽排布；关闭 JS 时三组内容全部展开；整车工程与 AI 工程只展示技能名 + 描述两列，不带熟练度评分（≤640px 单列堆叠）。工具链按 7 个语义分组展示（整车仿真 / AI 与编排 / 模型与推理 / 深度学习 / 开发环境与工具 / 语言与框架 / 数据与检索），标签配本地品牌图标（`img/tool-icons/` 共 35 个文件），均有官网、点击直达（新窗口打开）。成果区沿用同一套选项卡逻辑，分为专利 / 论文 / 经验报告三组，面板 `id` 同样支持 hash 直链。
 - **深空极简**: 浅色白底、暗色近黑底，indigo 单一强调色，四档文字层级、分区编号、卡片化经历，长页面也有清晰的视觉落点。
 - **滚动交互**: 顶部阅读进度条、导航自动高亮当前区块、内容滚动淡入，并遵循 `prefers-reduced-motion` 自动降级。
 - **响应式**: 在 375 / 768 / 1024 / 1440 四档宽度实测，主要宽度断点为 1140 / 900 / 760 / 640 / 520px；窄屏侧栏回落为顶部区块，表格自动堆叠成卡片；桌面矮屏（≤950px 高）压缩侧栏间距，仍放不下时侧栏内部滚动。
@@ -61,7 +61,7 @@
 | — | 概览 Overview（首屏封面，无分区编号） | `#about` | Hero 封面 `.hero`（姓名 / 职位 / 文案 / 关键数字） |
 | 1 | 教育背景 Education | `#education` | 时间 + 学校 + 专业 + 学位，配校徽 `img/HIT-dark.png` |
 | 2 | 工作经历 Experience | `#experience` | 公司选项卡 `.exp-tabs`（阿尔特 2025.07 — 至今 / 福田康明斯 2013.04 — 2025.04 / 奇瑞汽车 2006.07 — 2013.04，按任职时间倒序）+ `.exp` 卡片（公司/职位/时间地点）+ `.bullets` 职责列表（整车动力经济性开发 / AI 多智能体与仿真平台）+ 获奖提示 `.award-callout` + 代表性项目表 `.table`；阿尔特段落含山子高科 A0 级增程 SUV、奇瑞中 VAN3.0 混动、动力经济性多智能体系统与插电式混合动力汽车动力经济性仿真能力建设项目四个平级项目 |
-| 3 | 技术能力 Skills | `#skills` | 分组选项卡 `.skill-tabs`（整车工程 6 项 / AI 工程 8 项 / 工具链 7 组，不吸顶）+ 技能名 / 描述两列 `.skill-list` + 工具链标签 `.tags`（7 个语义分组，图标文件 34 个） |
+| 3 | 技术能力 Skills | `#skills` | 分组选项卡 `.skill-tabs`（整车工程 6 项 / AI 工程 8 项 / 工具链 7 组，不吸顶）+ 技能名 / 描述两列 `.skill-list` + 工具链标签 `.tags`（7 个语义分组，图标文件 35 个） |
 | 4 | 专利 · 论文 · 经验报告 Publications | `#publications` | 成果选项卡 `.pub-tabs`（专利 13 项 / 论文 3 篇 / 经验报告 12 篇）+ `.pub-cards` 卡片（标题 / 类型状态 / 时间 / 署名，专利标题可点击查看原文） |
 | 5 | 获奖与荣誉 Honors | `#honors` | `[A1]` 编号 + 奖项 + 日期 + 角色/项目 + 奖杯 / 证书缩略图（点击看大图）；2026 阿尔特X光计划 AI 大赛二等奖（洞察奖）置顶展示并配奖杯缩略图 |
 
@@ -75,7 +75,7 @@
 ├── index.html     页面结构 + 全部文字内容 + 内联脚本（主题 / 选项卡 / 弹层 / 滚动交互）
 ├── style.css      设计令牌 + 明暗双主题 + 组件样式 + 响应式 + 打印样式
 ├── img/           本地图片：头像、校徽、公司 logo、微信二维码、奖杯与证书图（`*-thumb.webp` 为缩略图）等
-│   └── tool-icons/ 工具链品牌图标（34 个，SVG / PNG，见下方来源说明）
+│   └── tool-icons/ 工具链品牌图标（35 个，SVG / PNG，见下方来源说明）
 ├── Resume.pdf     简历占位文件，请替换成你自己的（文件名保持不变）
 ├── .nojekyll      告诉 GitHub Pages 不要用 Jekyll 处理
 ├── .gitignore     忽略私人资料、临时截图与系统文件
@@ -85,7 +85,7 @@
 
 `img/douyin-qr.png`（原抖音二维码）与 `img/IP.jpg` 当前都没有被页面引用，可按需清理。
 
-**工具链图标来源**：彩色 Logo 取自 [devicon](https://devicon.dev/)（MIT）与 [simple-icons](https://simpleicons.org/)（CC0），其中 Claude Code 使用 Claude 星芒标识，MinerU 用官方仓库 SVG，ModelScope、GGUF、FAISS 用本地 PNG，llama.cpp 取自 [ggml-org/llama.brand](https://github.com/ggml-org/llama.brand)（CC BY-NC 4.0，用于标识项目），AVL Cruise 取自本机安装目录 `resource\svgicons\ProductIcons\cruise.svg`，AMESim 取自 `Amesim\AMESim.ico` 的 256px 帧；均为各品牌商标，仅用于标识对应工具。新增图标时放进 `img/tool-icons/`，在 `.tag`（`a` 或 `span`）里加一个 16×16 的 `<img class="tool-ico">` 即可；横向长条 Logo 追加 `tool-ico--wide`，深色剪影追加 `tool-ico--dark`，深底亮字的双色图标追加 `tool-ico--swap`，暗色主题下需要提亮的彩色图标追加 `tool-ico--lift`（AMESim 在用）。
+**工具链图标来源**：彩色 Logo 取自 [devicon](https://devicon.dev/)（MIT）与 [simple-icons](https://simpleicons.org/)（CC0），其中 Claude Code 使用 Claude 星芒标识，MinerU 用官方仓库 SVG，ModelScope、GGUF、FAISS 用本地 PNG，llama.cpp 取自 [ggml-org/llama.brand](https://github.com/ggml-org/llama.brand)（CC BY-NC 4.0，用于标识项目），AVL Cruise 取自本机安装目录 `resource\svgicons\ProductIcons\cruise.svg`，AMESim 取自 `Amesim\AMESim.ico` 的 256px 帧，Strata 取自官方 logo lockup 裁剪出的三道横条标识（`strata.svg`）；均为各品牌商标，仅用于标识对应工具。新增图标时放进 `img/tool-icons/`，在 `.tag`（`a` 或 `span`）里加一个 16×16 的 `<img class="tool-ico">` 即可；横向长条 Logo 追加 `tool-ico--wide`，深色剪影追加 `tool-ico--dark`，深底亮字的双色图标追加 `tool-ico--swap`，暗色主题下需要提亮的彩色图标追加 `tool-ico--lift`（AMESim 在用）。
 
 ## 视觉规范
 
